@@ -1,0 +1,153 @@
+{
+  "languages": [
+    "ko",
+    "en",
+    "ja",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "nl",
+    "pl",
+    "pt-PT"
+  ],
+  "pages": [
+    {
+      "language": "ko",
+      "sections": 17,
+      "languageLinks": 10,
+      "localLinksAndAssets": 35,
+      "sha256": "2f34ba9f4ff749824eb94f87486a51b79cc3f5459322d4361320b62ae62e9c94"
+    },
+    {
+      "language": "en",
+      "sections": 17,
+      "languageLinks": 10,
+      "localLinksAndAssets": 35,
+      "sha256": "af962ac65cc03c9eacd8c410229248664d0927c2cd12f384edf1bbbd31301ddc"
+    },
+    {
+      "language": "ja",
+      "sections": 17,
+      "languageLinks": 10,
+      "localLinksAndAssets": 35,
+      "sha256": "2650a1345528c63131cb1a991a5d14cefd09a093c5d64049530cfca411e18581"
+    },
+    {
+      "language": "de",
+      "sections": 17,
+      "languageLinks": 10,
+      "localLinksAndAssets": 35,
+      "sha256": "ff8c28e541bb44052b9b0e8a60dd532e5aa72c39d573b96b3d5b0746684df1cc"
+    },
+    {
+      "language": "fr",
+      "sections": 17,
+      "languageLinks": 10,
+      "localLinksAndAssets": 35,
+      "sha256": "a0b98e2550c6fefc074c43459f87f47fe6b8658b91dbaaa0079e723374f646ac"
+    },
+    {
+      "language": "es",
+      "sections": 17,
+      "languageLinks": 10,
+      "localLinksAndAssets": 35,
+      "sha256": "758a5a366eac36af882db35f73c5a12318d192353bcfd79da2350a13619a89ed"
+    },
+    {
+      "language": "it",
+      "sections": 17,
+      "languageLinks": 10,
+      "localLinksAndAssets": 35,
+      "sha256": "94a5f07c904ec56a8d25baa10ffd65ad79658478cc545de96aafb2fa187ea83e"
+    },
+    {
+      "language": "nl",
+      "sections": 17,
+      "languageLinks": 10,
+      "localLinksAndAssets": 35,
+      "sha256": "96e35e19b938593c82dfee275b5a6f44a64942c7de0e65925ff98384903cf03e"
+    },
+    {
+      "language": "pl",
+      "sections": 17,
+      "languageLinks": 10,
+      "localLinksAndAssets": 35,
+      "sha256": "72f71b64d71e421162e605cd2cb0e9666f726cc2e2fd6e7109f01cfd027b0c84"
+    },
+    {
+      "language": "pt-PT",
+      "sections": 17,
+      "languageLinks": 10,
+      "localLinksAndAssets": 35,
+      "sha256": "d66f91d7de93207b9c790b8a038cb39396a6c5b992fedff4a27838ce2dd5bd2d"
+    }
+  ],
+  "sourceComparison": {
+    "appIdentifiers": [
+      "ko",
+      "en",
+      "ja",
+      "de",
+      "fr",
+      "es",
+      "it",
+      "nl",
+      "pl",
+      "pt-PT"
+    ],
+    "catalogLocales": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "pl",
+      "pt-PT"
+    ],
+    "projectRegions": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "pl",
+      "pt-PT"
+    ]
+  },
+  "protectedExistingFiles": [
+    "invite/index.html",
+    "invite/invite.css",
+    "invite/invite.js",
+    "ja/privacy.html",
+    "ko/privacy.html",
+    "privacy.html",
+    "simple-keyboard/de/index.html",
+    "simple-keyboard/de/privacy.html",
+    "simple-keyboard/en/index.html",
+    "simple-keyboard/en/privacy.html",
+    "simple-keyboard/es/index.html",
+    "simple-keyboard/es/privacy.html",
+    "simple-keyboard/fr/index.html",
+    "simple-keyboard/fr/privacy.html",
+    "simple-keyboard/index.html",
+    "simple-keyboard/it/index.html",
+    "simple-keyboard/it/privacy.html",
+    "simple-keyboard/ja/index.html",
+    "simple-keyboard/ja/privacy.html",
+    "simple-keyboard/ko/index.html",
+    "simple-keyboard/ko/privacy.html",
+    "simple-keyboard/privacy.html",
+    "simple-keyboard/pt/index.html",
+    "simple-keyboard/pt/privacy.html",
+    "simple-keyboard/style.css",
+    "styles.css",
+    "theme.js"
+  ]
+}

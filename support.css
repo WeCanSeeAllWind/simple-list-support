@@ -1,0 +1,33 @@
+/* Support-only wrapping; the privacy pages keep their existing styles. */
+header nav a { overflow-wrap: anywhere; }
+.languages a { white-space: nowrap; }
+h2, main p, .contents a { overflow-wrap: anywhere; }
+.language-picker {
+  display: flex;
+  align-items: center;
+  gap: .625rem;
+  margin-inline-start: auto;
+  max-width: 100%;
+  font-size: 1rem;
+}
+.language-picker[hidden] { display: none; }
+.language-picker label { flex-shrink: 0; }
+.language-select { position: relative; min-width: 0; }
+.language-select select {
+  appearance: none;
+  max-width: 100%;
+  padding-inline-end: 2.25rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.language-select svg {
+  position: absolute;
+  inset-inline-end: .75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+header noscript { width: 100%; }
+@media (max-width: 480px) {
+  header .brand { width: auto; }
+}
