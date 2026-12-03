@@ -1,0 +1,147 @@
+{
+  "ui": {
+    "skip": "Skip to content",
+    "title": "Support",
+    "privacy": "Privacy",
+    "language": "Language",
+    "intro": "Help with your lists, purchases and iCloud.",
+    "contact": "Email support",
+    "contactHint": "Include your app version, device and what happened.",
+    "contents": "On this page",
+    "appearance": "Appearance",
+    "themes": [
+      "System",
+      "Light",
+      "Dark"
+    ],
+    "author": "Baek Pung Ryu"
+  },
+  "sections": [
+    {
+      "id": "topic-0",
+      "title": "Lists on this device",
+      "paragraphs": [
+        "Writing and checking lists is free. Local lists are stored on the device where you create them."
+      ]
+    },
+    {
+      "id": "topic-1",
+      "title": "iCloud and shared lists",
+      "paragraphs": [
+        "Once Premium access is verified, iCloud connects in the background. If a connection needs attention, open Settings → Sync & Sharing. Everyone sharing a list needs verified Premium access, through their own purchase or an eligible purchase shared through Apple Family Sharing.",
+        "Invite a friend in Simple List first. After they accept, turn on sharing for a list and choose friends. The list is added automatically; no separate list acceptance is needed. A friend invitation connects you in the app. Apple Family Sharing shares eligible purchases. Neither automatically gives access to your lists; the owner chooses which lists to share."
+      ]
+    },
+    {
+      "id": "topic-2",
+      "title": "Purchases",
+      "paragraphs": [
+        "Premium is a one-time purchase. The app shows the App Store price before purchase. Existing purchases and eligible family-shared access are checked automatically when the app opens or returns to the foreground.",
+        "Check the Apple Account used for App Store purchases: the purchasing account for a direct purchase, or your own eligible family member account for a shared purchase. You do not need to sign in with the purchaser’s account. The iCloud account used for lists is a separate connection.",
+        "If Premium is missing, check the existing purchase and the Family Sharing conditions below, then reopen the app while online. Contact support if access is still missing. Do not buy again to fix missing access."
+      ]
+    },
+    {
+      "id": "family-sharing",
+      "title": "Apple Family Sharing and Premium",
+      "paragraphs": [
+        "Simple List supports Apple Family Sharing for Premium. One eligible purchase can provide Premium to the purchaser and up to five other members of the same Apple family group. Each person uses their own Apple Account; the app must verify Premium access for every participant.",
+        "For this non-consumable purchase, the family organizer’s Purchase Sharing must be enabled, and both the purchaser and the receiving member must have Share My Purchases enabled. The app must not be hidden from purchase history. Apple’s account, country or region, and purchase eligibility rules also apply. Review the current conditions in your device’s Family settings and Apple’s guide below.",
+        "A friend invitation in the app does not add anyone to an Apple family or share a purchase. Family membership does not create a friend connection or share lists. Once Premium is recognized, connect as friends in Simple List and share the lists you choose. Buying again cannot repair missing purchase access or removed list permission."
+      ],
+      "appleGuide": "Apple’s guide to sharing purchases with your family"
+    },
+    {
+      "id": "sync-status",
+      "title": "Sync progress and retries",
+      "paragraphs": [
+        "Temporary sync failures are tried up to three times, waiting at least 2 then 8 seconds. A longer wait requested by Apple takes priority. Progress means sync or a retry is in progress. After all three attempts fail, the app explains what happened and what to do. Errors requiring your action, such as signing in or freeing storage, are shown without unnecessary retries. Local lists remain available. The app also retries when the network returns, it becomes active, or you use the refresh icon."
+      ]
+    },
+    {
+      "id": "sync-network",
+      "title": "Offline or unstable connection",
+      "paragraphs": [
+        "Connect to Wi-Fi or cellular data, then use the refresh icon in Settings → Sync & Sharing. Offline, you can keep using lists stored on this device. A failed network request does not revoke a verified purchase. Other devices receive changes after sync succeeds. A connected icon alone does not confirm that every change was uploaded."
+      ]
+    },
+    {
+      "id": "sync-server",
+      "title": "iCloud server busy or still checking data",
+      "paragraphs": [
+        "Wait for the automatic retry. Apple may request a longer wait. If an error remains, refresh later. If it keeps occurring, contact support with the app version, device, time and exact message. Do not delete or reinstall the app to retry. Temporary account verification delays are also retried; they do not mean you have signed out. Wait, then refresh if the notice remains."
+      ]
+    },
+    {
+      "id": "sync-account",
+      "title": "iCloud account needs attention",
+      "paragraphs": [
+        "In your device settings, check Apple account sign-in and Simple List’s permission to use iCloud. Devices syncing your own lists need the same iCloud account. Your App Store purchase account may be separate. Resolve the account notice, then refresh. Do not send passwords or verification codes to support."
+      ]
+    },
+    {
+      "id": "sync-quota",
+      "title": "iCloud storage is full",
+      "paragraphs": [
+        "Check cloud storage in device settings → Apple account → iCloud. Remove data you no longer need, or adjust your storage plan if you choose, then refresh in Simple List. Cloud storage and free space on this device are separate. Local lists are retained."
+      ]
+    },
+    {
+      "id": "sync-permission",
+      "title": "Access to a shared list changed",
+      "paragraphs": [
+        "Check Premium access and list permission separately. Everyone needs verified Premium access from a direct purchase or an eligible Apple family-shared purchase. If Premium is missing, review the purchase and Family Sharing sections above.",
+        "Ask the owner to check that the list is still shared with your iCloud account, with the intended read or edit permission. If the friend connection was removed, accept a new friend invitation first. Shared lists are added automatically when both devices are online. Apple Family Sharing does not grant list access. Repeated refreshes or another purchase cannot restore permission removed by the owner."
+      ]
+    },
+    {
+      "id": "sync-local",
+      "title": "Changes cannot be saved on this device",
+      "paragraphs": [
+        "Check free space in the device’s storage settings, then reopen the app. A device saving error does not by itself mean iCloud storage is full. If it continues, contact support. Avoid deleting the app: unsynced changes may exist only on this device."
+      ]
+    },
+    {
+      "id": "sync-configuration",
+      "title": "App configuration or persistent sync error",
+      "paragraphs": [
+        "Install the latest Simple List update. If the error persists, email the app version, device, approximate time and exact message or screenshot to support. Exclude passwords, verification codes and private list contents. App configuration errors require developer investigation; changing accounts or buying again is not the fix."
+      ]
+    },
+    {
+      "id": "topic-11",
+      "title": "Time reminders",
+      "paragraphs": [
+        "Open an item, choose its reminder, then select a date and time and save. Notifications require permission in your device settings. Location reminders are not supported."
+      ]
+    },
+    {
+      "id": "topic-12",
+      "title": "Widgets",
+      "paragraphs": [
+        "Choose an accessible list for the widget. A widget check opens the app to save the change. If a list is deleted or access changes, the widget may need to refresh."
+      ]
+    },
+    {
+      "id": "topic-13",
+      "title": "Opening an invitation",
+      "paragraphs": [
+        "Use the Simple List invitation link in any messaging app. Accept a friend invitation once in the app. Lists subsequently shared by that friend are added automatically. If a chat’s browser keeps the page open, choose Open Simple List or Open in Safari. An iCloud web login is not required. Without the app, install Simple List and reopen the original link. Browser policies may prevent automatic app launch."
+      ]
+    },
+    {
+      "id": "topic-14",
+      "title": "Wrong account, cancelled or expired invitation",
+      "paragraphs": [
+        "Use the device’s Apple account that received the invitation. If it was addressed to another account, ask for a new invitation to your current email. Ask the sender to replace a cancelled or expired invitation. Each participant needs Premium. Repeated clicks do not create another friend connection; Apple’s server confirms acceptance."
+      ]
+    },
+    {
+      "id": "topic-15",
+      "title": "Friend names and sharing delivery",
+      "paragraphs": [
+        "Enter a nickname for your friend when creating or accepting their first invitation. If an existing friend has no name, set it in the friend details or friend selection screen. Nicknames stay on this device and do not change an account or access. Choose a friend with the switch; the sheet closes and sharing is applied in the background. If delivery fails, use Retry in Sync & Sharing. Removing a friend also ends list sharing in both directions. Your original lists and sharing with other friends remain."
+      ]
+    }
+  ]
+}
