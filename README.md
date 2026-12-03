@@ -24,4 +24,4 @@ The seven added languages link to the unchanged English privacy policy and label
 
 For a local preview, run a static HTTP server from the repository. To mirror the production path exactly, serve a parent directory containing this checkout as `simple-list-support`, then open `/simple-list-support/`. The validator accepts `--preview-url http://127.0.0.1:PORT/simple-list-support/` to check linked files over HTTP.
 
-This review branch has not been deployed or merged into the default branch. See [VALIDATION.md](VALIDATION.md) for scope, results and limitations.
+See [VALIDATION.md](VALIDATION.md) for the initial local review and [the final localization and policy review](validation/2026-12-04-review.md) for the publication candidate. Publication was authorized on 4 December 2026 after this additional review. The original GitHub Pages URL and hosting configuration are retained.
