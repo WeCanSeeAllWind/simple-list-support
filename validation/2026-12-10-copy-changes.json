@@ -1,0 +1,157 @@
+[
+  {
+    "locale": "en",
+    "section": "sync-status",
+    "old": "Temporary sync failures are tried up to three times, waiting at least 2 then 8 seconds.",
+    "new": "If a temporary error interrupts syncing, the app makes up to three attempts in total, waiting at least 2 seconds before the second attempt and 8 seconds before the third.",
+    "reason": "실패 자체를 시도한다는 어색한 문장을 실제 동기화 시도와 대기 순서로 명확하게 정리"
+  },
+  {
+    "locale": "en",
+    "section": "topic-12",
+    "old": "A widget check opens the app to save the change.",
+    "new": "When you check off an item in a widget, the app opens to save the change.",
+    "reason": "widget check가 위젯 점검으로 읽히지 않도록 항목 완료 동작을 명시"
+  },
+  {
+    "locale": "en",
+    "section": "sync-local",
+    "old": "A device saving error does not by itself mean iCloud storage is full.",
+    "new": "A failure to save on this device does not by itself mean iCloud storage is full.",
+    "reason": "device saving error라는 직역 표현을 기기 내 저장 실패로 명확하게 정리"
+  },
+  {
+    "locale": "ko",
+    "section": "sync-status",
+    "old": "일시적인 동기화 실패는 총 3회 시도하며 시도 사이에 최소 2초·8초를 기다립니다.",
+    "new": "일시적인 오류가 발생하면 동기화를 총 3회까지 시도하며, 두 번째 시도 전에는 최소 2초, 세 번째 시도 전에는 최소 8초를 기다립니다.",
+    "reason": "실패를 시도한다는 어색한 주어와 대기 순서 보완"
+  },
+  {
+    "locale": "ko",
+    "section": "topic-12",
+    "old": "위젯의 체크는 앱을 열어 변경을 저장합니다.",
+    "new": "위젯에서 항목을 완료로 표시하면 변경을 저장하기 위해 앱이 열립니다.",
+    "reason": "위젯 점검과 항목 완료를 구분하고 저장 성공을 무조건 보장하지 않음"
+  },
+  {
+    "locale": "ja",
+    "section": "topic-11",
+    "field": "title",
+    "old": "時刻の通知",
+    "new": "リマインダー",
+    "reason": "실제 앱의 알림 설정 메뉴와 동일한 일본어 용어 사용"
+  },
+  {
+    "locale": "ja",
+    "section": "topic-11",
+    "old": "項目を開き、通知の日付と時刻を選んで保存してください。デバイス設定で通知の許可が必要です。位置による通知には対応していません。",
+    "new": "項目を開いて「リマインダー」を選び、日付と時刻を設定して保存してください。通知を受け取るには、デバイス設定で通知を許可する必要があります。位置情報に基づくリマインダーには対応していません。",
+    "reason": "앱의 리마인더 설정과 OS의 알림 허용을 구분"
+  },
+  {
+    "locale": "ja",
+    "section": "topic-12",
+    "old": "ウィジェットのチェックはアプリを開いて変更を保存します。",
+    "new": "ウィジェットで項目を完了にすると、変更を保存するためにアプリが開きます。",
+    "reason": "チェック의 대상과 앱 열림 동작을 명확히 설명"
+  },
+  {
+    "locale": "ja",
+    "section": "topic-14",
+    "old": "参加者それぞれにPremiumが必要です。",
+    "new": "参加者全員にプレミアムの利用権が必要です。",
+    "reason": "앱의 プレミアム 표기와 이용 권한 용어로 통일"
+  },
+  {
+    "locale": "de",
+    "section": "topic-2",
+    "old": "Prüfen Sie den Apple Account für App Store-Käufe: bei einem eigenen Kauf das Käuferkonto, bei der Familienfreigabe Ihr eigenes berechtigtes Familienkonto.",
+    "new": "Prüfen Sie den Apple Account für Ihre App Store-Käufe. Bei einem eigenen Kauf verwenden Sie das Konto, mit dem Sie gekauft haben; bei der Familienfreigabe Ihren eigenen Account als berechtigtes Familienmitglied.",
+    "reason": "Familienkonto가 가족 공용 계정처럼 오해되지 않도록 본인의 계정임을 설명"
+  },
+  {
+    "locale": "de",
+    "section": "sync-server",
+    "old": "Löschen oder installieren Sie die App dafür nicht neu.",
+    "new": "Löschen Sie die App nicht und installieren Sie sie nicht neu, nur um die Synchronisierung erneut zu versuchen.",
+    "reason": "삭제와 재설치를 각각 분명한 금지 동작으로 안내"
+  },
+  {
+    "locale": "fr",
+    "section": "family-sharing",
+    "old": "Une fois Premium reconnu, connectez-vous comme amis dans Simple List et partagez les listes souhaitées.",
+    "new": "Une fois l’accès à Premium confirmé, ajoutez la personne à vos amis dans Simple List et partagez les listes souhaitées.",
+    "reason": "connectez-vous가 계정 로그인 안내로 오해되지 않도록 친구 추가 동작을 명시"
+  },
+  {
+    "locale": "fr",
+    "section": "sync-network",
+    "old": "Un échec réseau ne retire pas un droit d’achat vérifié.",
+    "new": "Un échec réseau ne supprime pas un accès Premium déjà vérifié.",
+    "reason": "구매할 권리가 아닌 이미 확인된 Premium 이용 권한을 뜻하도록 정리"
+  },
+  {
+    "locale": "es",
+    "section": "topic-2",
+    "old": "Comprueba la cuenta de Apple utilizada para las compras del App Store: la cuenta compradora si compraste directamente, o tu propia cuenta de familiar con derecho a la compra compartida.",
+    "new": "Comprueba la cuenta de Apple utilizada para las compras del App Store: la cuenta con la que hiciste la compra si compraste directamente, o tu propia cuenta como miembro de la familia con acceso a la compra compartida.",
+    "reason": "cuenta compradora라는 직역 표현과 가족 계정의 의미를 보완"
+  },
+  {
+    "locale": "es",
+    "section": "sync-network",
+    "old": "Un fallo de red no revoca un derecho de compra verificado.",
+    "new": "Un fallo de red no revoca el acceso a Premium ya verificado.",
+    "reason": "구매 권리와 Premium 이용 권한을 구분"
+  },
+  {
+    "locale": "it",
+    "section": "topic-2",
+    "old": "Gli acquisti esistenti e l’accesso idoneo condiviso in famiglia vengono verificati automaticamente all’apertura dell’app o al suo ritorno in primo piano.",
+    "new": "Gli acquisti già effettuati e l’accesso a Premium ottenuto tramite acquisti idonei condivisi in famiglia vengono verificati automaticamente all’apertura dell’app o al suo ritorno in primo piano.",
+    "reason": "idoneo가 이용 권한 자체가 아닌 공유 대상 구매를 수식하도록 수정"
+  },
+  {
+    "locale": "it",
+    "section": "topic-2",
+    "old": "Controlla l’Apple Account usato per gli acquisti sull’App Store: l’account acquirente per un acquisto diretto oppure il tuo account di familiare idoneo per un acquisto condiviso.",
+    "new": "Controlla l’Apple Account usato per gli acquisti sull’App Store: per un acquisto diretto, quello con cui hai acquistato; per In famiglia, il tuo account personale di membro della famiglia che ha diritto all’acquisto condiviso.",
+    "reason": "계정이 구매자라는 직역과 가족 공용 계정으로 읽힐 수 있는 표현 개선"
+  },
+  {
+    "locale": "nl",
+    "section": "sync-permission",
+    "old": "Controleer Premium-toegang en lijsttoestemming afzonderlijk.",
+    "new": "Controleer de toegang tot Premium en de toegangsrechten voor de lijst afzonderlijk.",
+    "reason": "생소한 합성어 lijsttoestemming을 실제 목록 접근 권한으로 풀어 씀"
+  },
+  {
+    "locale": "nl",
+    "section": "topic-15",
+    "old": "Als je de schakelaar van een vriend wijzigt, sluit het venster en wordt de deling op de achtergrond toegepast.",
+    "new": "Als je de schakelaar van een vriend wijzigt, sluit het venster en wordt het delen van de lijst op de achtergrond bijgewerkt.",
+    "reason": "deling의 산술 나눗셈 의미와 공유 의미의 혼동을 줄임"
+  },
+  {
+    "locale": "pl",
+    "section": "topic-2",
+    "old": "Sprawdź konto Apple używane do zakupów w App Store: konto nabywcy przy zakupie własnym lub własne uprawnione konto członka rodziny przy zakupie udostępnionym.",
+    "new": "Sprawdź konto Apple używane do zakupów w App Store: konto, na którym dokonano zakupu, lub własne konto Apple, jeśli przysługuje Ci dostęp do zakupu udostępnionego w rodzinie.",
+    "reason": "부자연스러운 uprawnione konto 대신 가족 구매 접근 대상과 본인 계정을 명확하게 연결"
+  },
+  {
+    "locale": "pl",
+    "section": "sync-quota",
+    "old": "zmień plan miejsca, jeśli chcesz",
+    "new": "zmień pakiet miejsca w iCloud, jeśli chcesz",
+    "reason": "저장 공간 요금제를 뜻하는 자연스러운 명사구 사용"
+  },
+  {
+    "locale": "pt-PT",
+    "section": "sync-permission",
+    "old": "através de compra própria ou compra familiar partilhada elegível",
+    "new": "através de uma compra própria ou de uma compra elegível partilhada com a família",
+    "reason": "대상 구매와 가족 공유의 수식 관계를 자연스럽게 정리"
+  }
+]

@@ -12,8 +12,8 @@
       "Invita prima un amico in Simple List. Dopo che ha accettato, attiva la condivisione di un elenco e scegli gli amici. L’elenco viene aggiunto automaticamente, senza altre accettazioni. L’invito collega gli amici nell’app; In famiglia di Apple condivide gli acquisti idonei. Nessuno dei due concede automaticamente accesso ai tuoi elenchi: il proprietario sceglie quali condividere."
     ]},
     {"id": "topic-2", "title": "Acquisti", "paragraphs": [
-      "Premium si acquista una sola volta. L’app mostra il prezzo dell’App Store prima dell’acquisto. Gli acquisti esistenti e l’accesso idoneo condiviso in famiglia vengono verificati automaticamente all’apertura dell’app o al suo ritorno in primo piano.",
-      "Controlla l’Apple Account usato per gli acquisti sull’App Store: l’account acquirente per un acquisto diretto oppure il tuo account di familiare idoneo per un acquisto condiviso. Non devi accedere con l’account di chi ha acquistato. L’account iCloud usato per gli elenchi è una connessione separata.",
+      "Premium si acquista una sola volta. L’app mostra il prezzo dell’App Store prima dell’acquisto. Gli acquisti già effettuati e l’accesso a Premium ottenuto tramite acquisti idonei condivisi in famiglia vengono verificati automaticamente all’apertura dell’app o al suo ritorno in primo piano.",
+      "Controlla l’Apple Account usato per gli acquisti sull’App Store: per un acquisto diretto, quello con cui hai acquistato; per In famiglia, il tuo account personale di membro della famiglia che ha diritto all’acquisto condiviso. Non devi accedere con l’account di chi ha acquistato. L’account iCloud usato per gli elenchi è una connessione separata.",
       "Se Premium non compare, controlla l’acquisto esistente e le condizioni di In famiglia riportate sotto, poi riapri l’app con una connessione internet. Se l’accesso manca ancora, contatta l’assistenza. Non acquistare di nuovo per risolvere un problema di accesso."
     ]},
     {"id": "family-sharing", "title": "In famiglia di Apple e Premium", "paragraphs": [
